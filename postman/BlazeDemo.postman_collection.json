@@ -1,0 +1,43 @@
+{
+  "info": {
+    "name": "BlazeDemo Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Search Flights",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type","value":"application/x-www-form-urlencoded"}
+        ],
+        "url": {"raw":"https://blazedemo.com/reserve.php","protocol":"https","host":["blazedemo","com"],"path":["reserve.php"]},
+        "body": {
+          "mode":"urlencoded",
+          "urlencoded":[{"key":"fromPort","value":"Paris"},{"key":"toPort","value":"London"}]
+        }
+      }
+    },
+    {
+      "name": "Purchase Flight",
+      "request": {
+        "method":"POST",
+        "header":[{"key":"Content-Type","value":"application/x-www-form-urlencoded"}],
+        "url":{"raw":"https://blazedemo.com/purchase.php","protocol":"https","host":["blazedemo","com"],"path":["purchase.php"]},
+        "body": {
+          "mode":"urlencoded",
+          "urlencoded":[
+            {"key":"inputName","value":"Test User"},
+            {"key":"address","value":"Test Street"},
+            {"key":"city","value":"TestCity"},
+            {"key":"state","value":"TS"},
+            {"key":"zipCode","value":"12345"},
+            {"key":"creditCardNumber","value":"4111111111111111"},
+            {"key":"cardType","value":"Visa"},
+            {"key":"nameOnCard","value":"Test User"}
+          ]
+        }
+      }
+    }
+  ]
+}

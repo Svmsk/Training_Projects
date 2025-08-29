@@ -1,0 +1,11 @@
+/target/
+/.idea/
+/.vscode/
+/*.iml
+*.log
+*.class
+allure-results/
+allure-report/
+.DS_Store
+node_modules/
+.env
